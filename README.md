@@ -89,7 +89,7 @@ LICENSE                   # pernyataan hak cipta
 
 ## Pencipta
 
-Syafriadi · Nirsal · Iriansa · Ichwan Muis
+Syafriadi · Nirsal · Iriansa · Akramunnisa · Sukmawati
 Program Studi Informatika, Fakultas Teknik Komputer, Universitas Cokroaminoto Palopo.
 
 ## Pendanaan
