@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Pengujian & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.json
+
+# Keluaran program
+*.geojson
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

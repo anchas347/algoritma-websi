@@ -1,0 +1,3 @@
+# Pustaka untuk pengujian (white-box)
+pytest>=7.4
+coverage>=7.3
